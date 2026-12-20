@@ -1,4 +1,4 @@
--- CMPE343 Smart City DB - Queries (Parts
+
 
 --Query  1. assets with uppercase code, lowercase status and district prefix
 SELECT
