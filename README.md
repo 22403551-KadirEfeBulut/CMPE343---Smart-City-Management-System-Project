@@ -1,7 +1,22 @@
-# CMPE343---Smart-City-Management-System-Project
+# CMPE343 Smart City Management System Project
 
-Smart City Management System ERD
+## Smart City Management System ERD
 <img width="1600" height="1101" alt="ERD " src="https://github.com/user-attachments/assets/41d31d80-2d1f-4a51-8113-f0b9d696a678" />
+
+## Create Table Code
+<img width="487" height="113" alt="image" src="https://github.com/user-attachments/assets/6a4aebc7-16ae-42b3-8925-c813357d7a96" />
+<img width="690" height="161" alt="image" src="https://github.com/user-attachments/assets/a13166ae-c31d-4987-ae1c-95d7df2d1378" />
+<img width="747" height="197" alt="image" src="https://github.com/user-attachments/assets/121d19e3-250c-4597-8b8a-149c2d16452b" />
+<img width="808" height="172" alt="image" src="https://github.com/user-attachments/assets/e5c0e9da-e78b-4731-8db7-63ec489d9128" />
+<img width="833" height="187" alt="image" src="https://github.com/user-attachments/assets/5bd1d453-e0cd-4240-8149-2aa4fafdda1a" />
+<img width="821" height="179" alt="image" src="https://github.com/user-attachments/assets/595fce6b-8d6e-4383-8063-495665266092" />
+<img width="1049" height="145" alt="image" src="https://github.com/user-attachments/assets/f410caf4-1aec-41d8-be2f-8729093b7cd1" />
+<img width="1059" height="266" alt="image" src="https://github.com/user-attachments/assets/753687db-c6e2-488e-846a-a3e3af83942c" />
+<img width="770" height="197" alt="image" src="https://github.com/user-attachments/assets/069479a7-7ce1-4984-9cdd-0a3462181001" />
+<img width="738" height="149" alt="image" src="https://github.com/user-attachments/assets/6a748197-bc63-4cb7-8124-95824df73b52" />
+
+
+
 
 
 ## Inserts
@@ -34,50 +49,54 @@ Smart City Management System ERD
 
 ## SQL Queries (Part 1)
 
-### Query 1
+## Query 1
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 30 41" src="https://github.com/user-attachments/assets/c44b35a6-e90e-4446-9aaa-0a081a8ce05e" />
-### Query 2
+
+## Query 2
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 44 05" src="https://github.com/user-attachments/assets/e0270325-f798-4540-ba09-8dc5199592a0" />
-### Query 3
+
+## Query 3
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 44 38" src="https://github.com/user-attachments/assets/ff24c0f6-7226-4998-ae6c-182ae6f8fab3" />
 
-### Query 4
+## Query 4
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 45 06" src="https://github.com/user-attachments/assets/211032e4-ea96-47c5-962d-eed625593f54" />
 
-### Query 5
+## Query 5
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 45 25" src="https://github.com/user-attachments/assets/eb3ceda7-4206-4969-ae14-ed3165e138fd" />
 
-### Query 6
+## Query 6
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 45 48" src="https://github.com/user-attachments/assets/4892b9c3-91db-4c8f-8040-9c24a1970b3b" />
 
-### Query 7
+## Query 7
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 46 05" src="https://github.com/user-attachments/assets/21783556-da2c-41eb-8663-8a9171d84b50" />
 
-### Query 8
+## Query 8
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 46 29" src="https://github.com/user-attachments/assets/94ffd790-857d-4339-9a7c-0def483d1383" />
 
-### Query 9
+## SQL Queries (Part 2)
+
+## Query 9
 <img width="1920" height="1020" alt="Screenshot 2026-12-20 112147" src="https://github.com/user-attachments/assets/66a685d9-59d3-407c-9d94-c46cafad2094" />
 
-### Query 10
+## Query 10
 <img width="1920" height="1020" alt="Screenshot 2026-12-20 112204" src="https://github.com/user-attachments/assets/6449eca7-cb25-4f59-aa75-715ef3926e73" />
 
-### Query 11
+## Query 11
 <img width="1920" height="1020" alt="Screenshot 2026-12-20 112223" src="https://github.com/user-attachments/assets/14eb95ce-3530-4ed0-a914-21b28de26789" />
 
-### Query 12
+## Query 12
 <img width="1920" height="1020" alt="Screenshot 2026-12-20 112242" src="https://github.com/user-attachments/assets/2c56bebf-aaa0-476f-a678-98184121cf1f" />
 
-### Query 13 
+## Query 13 
 <img width="1920" height="1020" alt="Screenshot 2026-12-20 112258" src="https://github.com/user-attachments/assets/96ea999c-2058-4406-bad3-68ea3ae3c72c" />
 
-### Query 14
+## Query 14
 <img width="1920" height="1020" alt="Screenshot 2026-12-20 112311" src="https://github.com/user-attachments/assets/784859f1-b79e-4309-aae9-f106961a0749" />
 
-### Query 15
+## Query 15
 <img width="1920" height="1020" alt="Screenshot 2026-12-20 112325" src="https://github.com/user-attachments/assets/ef3a41f7-3b54-4b13-b7d7-75f81569aed1" />
 
-### Query 16 
+## Query 16 
 <img width="1920" height="1020" alt="Screenshot 2026-12-20 112338" src="https://github.com/user-attachments/assets/8a3fbe1e-88a2-4d63-97b0-35d0e2fb2409" />
 
 
