@@ -2,6 +2,28 @@
 
 ## Smart City Management System ERD
 <img width="1600" height="1101" alt="ERD " src="https://github.com/user-attachments/assets/41d31d80-2d1f-4a51-8113-f0b9d696a678" />
+This Entity-Relationship Diagram (Chen notation) shows the 10-table database structure for the Smart City Management System[cite: 3]. It connects districts, citizens, city infrastructure, telemetry data, incidents, and maintenance operations[cite: 3].
+
+**Entities:**
+- **`districts`**: Stores city districts with their name, area, and population[cite: 3].
+- **`citizens`**: Keeps registered citizen contact details and registration dates[cite: 3].
+- **`infrastructure_assets`**: Main entity for city assets (supertype), storing location code, type, installation date, and condition status[cite: 3].
+  - **`street_lights`** *(ISA subtype)*: Stores bulb type, wattage, and auto-dimming info[cite: 3].
+  - **`traffic_sensors`** *(ISA subtype)*: Stores road name, lane count, detection range, and accident detection info[cite: 3].
+- **`asset_telemetry`**: Logs metric readings, units, threshold flags, and timestamps from assets[cite: 3].
+- **`service_incidents`**: Tracks reported issues (from citizens or sensors) with category, priority, description, and status[cite: 3].
+- **`work_order`**: Records maintenance tasks, assigned/completed dates, labor cost, and notes[cite: 3].
+- **`field_team`**: Holds maintenance team names, specializations, member counts, and availability[cite: 3].
+- **`material_usage`**: Tracks materials, quantities, and unit costs used in work orders[cite: 3].
+
+**Main Relationships:**
+- A **district** has many **citizens** (`1:N`) and contains many **infrastructure assets** (`1:N`)[cite: 3].
+- **Infrastructure assets** specialize into **street lights** and **traffic sensors** (`ISA`)[cite: 3].
+- An **asset** generates many **telemetry readings** (`1:N`) and can be concerned in many **service incidents** (`1:N`)[cite: 3].
+- A **citizen** can report many **service incidents** (`1:N`)[cite: 3].
+- A **service incident** triggers many **work orders** (`1:N`)[cite: 3].
+- A **field team** performs many **work orders** (`1:N`)[cite: 3].
+- A **work order** uses many **material usage** records (`1:N`)[cite: 3].
 
 ## Create Table Code
 <img width="487" height="113" alt="image" src="https://github.com/user-attachments/assets/6a4aebc7-16ae-42b3-8925-c813357d7a96" />
