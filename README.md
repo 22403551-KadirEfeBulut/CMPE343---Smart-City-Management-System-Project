@@ -4,7 +4,7 @@ Smart City Management System ERD
 <img width="1600" height="1101" alt="ERD " src="https://github.com/user-attachments/assets/41d31d80-2d1f-4a51-8113-f0b9d696a678" />
 
 
-Smart City Management System Project
+## Inserts
 <img width="1392" height="442" alt="image" src="https://github.com/user-attachments/assets/9dd037db-2cbb-4b6b-b462-98424c999a56" />
 <img width="1273" height="346" alt="image" src="https://github.com/user-attachments/assets/18d63f4c-6290-4f3d-b7e1-15a014dcdee8" />
 <img width="724" height="324" alt="image" src="https://github.com/user-attachments/assets/cb123431-e485-40ab-91b1-36c6a69200a7" />
