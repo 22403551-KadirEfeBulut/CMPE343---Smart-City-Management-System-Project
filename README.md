@@ -4,7 +4,7 @@ Smart City Management System ERD
 <img width="1600" height="1101" alt="ERD " src="https://github.com/user-attachments/assets/41d31d80-2d1f-4a51-8113-f0b9d696a678" />
 
 
-Smart City Management System Project
+## Inserts
 <img width="1392" height="442" alt="image" src="https://github.com/user-attachments/assets/9dd037db-2cbb-4b6b-b462-98424c999a56" />
 <img width="1273" height="346" alt="image" src="https://github.com/user-attachments/assets/18d63f4c-6290-4f3d-b7e1-15a014dcdee8" />
 <img width="724" height="324" alt="image" src="https://github.com/user-attachments/assets/cb123431-e485-40ab-91b1-36c6a69200a7" />
@@ -39,6 +39,31 @@ Smart City Management System Project
 
 ### Query 8
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 46 29" src="https://github.com/user-attachments/assets/94ffd790-857d-4339-9a7c-0def483d1383" />
+
+### Query 9
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112147" src="https://github.com/user-attachments/assets/66a685d9-59d3-407c-9d94-c46cafad2094" />
+
+### Query 10
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112204" src="https://github.com/user-attachments/assets/6449eca7-cb25-4f59-aa75-715ef3926e73" />
+
+### Query 11
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112223" src="https://github.com/user-attachments/assets/14eb95ce-3530-4ed0-a914-21b28de26789" />
+
+### Query 12
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112242" src="https://github.com/user-attachments/assets/2c56bebf-aaa0-476f-a678-98184121cf1f" />
+
+### Query 13 
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112258" src="https://github.com/user-attachments/assets/96ea999c-2058-4406-bad3-68ea3ae3c72c" />
+
+### Query 14
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112311" src="https://github.com/user-attachments/assets/784859f1-b79e-4309-aae9-f106961a0749" />
+
+### Query 15
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112325" src="https://github.com/user-attachments/assets/ef3a41f7-3b54-4b13-b7d7-75f81569aed1" />
+
+### Query 16 
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112338" src="https://github.com/user-attachments/assets/8a3fbe1e-88a2-4d63-97b0-35d0e2fb2409" />
+
 
 
 
