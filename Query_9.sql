@@ -1,4 +1,4 @@
--- 1. Wattage statistics by bulb type  [GROUP BY + COUNT / MIN / MAX / AVG / ROUND]
+-- 9. Wattage statistics by bulb type  [GROUP BY + COUNT / MIN / MAX / AVG / ROUND]
 SELECT bulb_type,
        COUNT(*)               AS light_count,
        MIN(wattage)           AS min_wattage,
