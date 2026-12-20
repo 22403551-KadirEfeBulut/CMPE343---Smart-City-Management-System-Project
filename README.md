@@ -40,6 +40,31 @@ Smart City Management System Project
 ### Query 8
 <img width="1470" height="838" alt="Screenshot 2026-12-19 at 20 46 29" src="https://github.com/user-attachments/assets/94ffd790-857d-4339-9a7c-0def483d1383" />
 
+### Query 9
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112147" src="https://github.com/user-attachments/assets/66a685d9-59d3-407c-9d94-c46cafad2094" />
+
+### Query 10
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112204" src="https://github.com/user-attachments/assets/6449eca7-cb25-4f59-aa75-715ef3926e73" />
+
+### Query 11
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112223" src="https://github.com/user-attachments/assets/14eb95ce-3530-4ed0-a914-21b28de26789" />
+
+### Query 12
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112242" src="https://github.com/user-attachments/assets/2c56bebf-aaa0-476f-a678-98184121cf1f" />
+
+### Query 13 
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112258" src="https://github.com/user-attachments/assets/96ea999c-2058-4406-bad3-68ea3ae3c72c" />
+
+### Query 14
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112311" src="https://github.com/user-attachments/assets/784859f1-b79e-4309-aae9-f106961a0749" />
+
+### Query 15
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112325" src="https://github.com/user-attachments/assets/ef3a41f7-3b54-4b13-b7d7-75f81569aed1" />
+
+### Query 16 
+<img width="1920" height="1020" alt="Screenshot 2026-12-20 112338" src="https://github.com/user-attachments/assets/8a3fbe1e-88a2-4d63-97b0-35d0e2fb2409" />
+
+
 
 
 
